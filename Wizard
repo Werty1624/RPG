@@ -1,0 +1,84 @@
+ Querty:
+def _inft_ (self, name, hp, power, armor, weapon):
+self.hp-hp
+4
+self. power-power self.armor-armor self.name-name
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+self. weapon-weapon
+class PDF (Qwerty) :
+def hello(self):
+printf Hello, My name is (self.nane) and im from Africa l def attack(self, enemy:
+print(f (self.nane) attacks(enemy.name) ')
+enemy.armor -- self.power if enemy.armor <e:
+enemy.hp + eneny.armor
+enemy •armor - e
+class Wizard(Qwerty) :
+def hello(self):
+print (f"In from MAGE Unit, my name is (self.name) ) def attack(self, enemy):
+printf' (self.name) shots at (enemy.name) ')
+enemy.armor -• self. power if eneny.armor <f:
+eneny.hp +- eneay.armor
+enemy•armor • e
+class Main_Hero(Qwerty):
+def hello(self):
+print(f' (self.name) я здесь чтобы оставить
+目）
+def attack(self, enemy):
+print(f' (self.name) attacks (enemy.name)
+
+
+
+
+
+
+
+
+
+
+agent- Mizard('mihawk',100,5,200,70)
+
+
+
+
+
+
+
+
+
+radicalist- PDF("P Diddy", 280,10,50, 30)
+hero- Main_Hero("john',150,20,70,50)
+print("Вы находитесь внутри Замка повелителя Black Демонов, вам необходимо утилизировать
+erd. ")
+finish • True
+while finish:
+action - Input( тебя выбор пройти на 1-Тронный зал 2-Личную комнату Лордадемонов\п что ты выберешь?") .Lower()
+if action - '1' or action - "Тронный зал":
+print("Зайдя в тронный зал,
+Маг по имени Mihawk сидить на тронне. ")
+Wizard.hello()
+answer • Input ("Я тебе Ждал"
